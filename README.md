@@ -2,6 +2,11 @@
 
 # VPS as code: running a small company's servers from a Git repo
 
+[![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)](https://www.linux.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+
 A case study from [Kortem](https://kortem.es). Built with my two co-founders. The repository is private, so this covers the design, a lesson from operating it, and what I built.
 
 ## The problem

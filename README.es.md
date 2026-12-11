@@ -2,6 +2,11 @@
 
 # VPS as code: gestionar los servidores de una empresa pequeña desde un repositorio Git
 
+[![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)](https://www.linux.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+
 Caso de estudio de [Kortem](https://kortem.es). Hecho con mis dos cofundadores. El repositorio es privado, así que esto cubre el diseño, una lección de operarlo y lo que construí yo.
 
 ## El problema
